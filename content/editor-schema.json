@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "pageDiscovery": ["index.html", "pages/**/*.html"],
+  "pageSelector": "main[data-page-id]",
+  "pageIdAttribute": "data-page-id",
+  "blockSelector": "[data-block-id][data-block-type]",
+  "blockIdAttribute": "data-block-id",
+  "blockTypes": ["hero", "text", "text-image", "gallery", "people-list", "cards", "text-list", "timeline", "news-list"],
+  "imageSelector": "img[data-content-image]",
+  "imageIdAttribute": "data-content-image",
+  "imageRoot": "media/images/",
+  "sidebarSelector": "nav[data-sidebar]",
+  "sidebarIdAttribute": "data-sidebar",
+  "sidebarItemSelector": "a[href]",
+  "encoding": "UTF-8",
+  "saveTarget": "project-files"
+}
